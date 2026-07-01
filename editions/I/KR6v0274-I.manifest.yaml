@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0274/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0274/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 東平郡須昌縣□檀寺造經碑
+  identifiers:
+    krp: KR6v0274
+    cbeta: I01n0068
+    cbeta_old_id: I01n0068
+    authorityid: CA0008203
+    json_key: I0068
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0068.xml
+    old_id: I01n0068
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0274_000-I.yaml, hash: 'sha256:292010fabb317a94c391cb5a4462000c3cd4eab64c148d327287c3da97c5add9'}
+  - {seq: 1, filename: KR6v0274_001-I.yaml, hash: 'sha256:9148e0cc3ff48f5b6a882fe4a8ad1b5720e519c56276d5ce42b39ba108579b2e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0274_000-I.markers.yaml, hash: 'sha256:382c5f3b883004b4b7978c2e28e8c002443041b4821df4c53e6a4f391848199a'}
+  - {seq: 1, role: markers, filename: assets/KR6v0274_001-I.markers.yaml, hash: 'sha256:8f4f393fcf54f4deab630051f67cdf3160f61ed2f4b3007145c0b21125daf30c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0274_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 257
+  label: 東平郡須昌縣□檀寺造經碑
+  type: juan
+  level: 1
+hash: sha256:333c99c7391b119834d3a985f1b2ae4139800d513bcbabc2362d0e4073d30fea

@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6v0274/i/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 大齊東平郡須昌縣檀寺碑夫旨理淵寂凝然澄湛百非不能非其非千是無以是其是形言絶相万像無能比其色十住猶疑凡情之所觀自非應說教門真叵顯是以降神閻浮曜靈光於羅衛戒風吹於大千慈海流於十域慧鏡照愚若琉璃之現色影魔道心有緣皆益攝影雙林息障邁於千不疏體五住之蹤何能信矣佛弟子比丘法慧欲使聖教再彰神暉重朗遠召工奉剛雕玉置靈尊於上堪剟觀音經於下願使皇道竄興父師常樂邑儀諸人龍華初會法界有形等成正覺其頌曰真趣幽微弗可言宣大慈垂訓以教流傳初演鹿菀靈鷲陳章摧魔伏道如日照霜敬造形置于巖壑刊經揚義法流枯涸大齊皇建元年庚辰九月己酉朔三日辛亥造經碑
+  hash: sha256:2e1e12f8ac92dfdde6947de29b293d22acf652eb32ebef93345fb9118da9e68c
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 東平郡須昌縣□檀寺造經碑, id: KR6v0274_I_001-juan-start, juan_n: '001', jhead: 東平郡須昌縣□檀寺造經碑}
+metadata:
+  title: 東平郡須昌縣□檀寺造經碑
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0068.xml
+    old_id: I01n0068
+hash: sha256:e49db80b5670e4109652e2724f38c50d38b8bfbe42346b1d1cbd3ae384863d12

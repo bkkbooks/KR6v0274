@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0274/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 東平郡須昌縣□檀寺造經碑
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0068.xml
+    old_id: I01n0068
+hash: sha256:292010fabb317a94c391cb5a4462000c3cd4eab64c148d327287c3da97c5add9
