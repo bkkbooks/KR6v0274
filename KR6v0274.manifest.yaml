@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0274_000.yaml, hash: 'sha256:292010fabb317a94c391cb5a4462000c3cd4eab64c148d327287c3da97c5add9'}
-  - {seq: 1, filename: KR6v0274_001.yaml, hash: 'sha256:e49db80b5670e4109652e2724f38c50d38b8bfbe42346b1d1cbd3ae384863d12'}
+  - {seq: 1, filename: KR6v0274_001.yaml, hash: 'sha256:9148e0cc3ff48f5b6a882fe4a8ad1b5720e519c56276d5ce42b39ba108579b2e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0274_001.markers.yaml, hash: 'sha256:4f1979c5ef2d2bd01df14caaf1a0f2d2d5668b0cf2518a4051fa1d9ff1a5453d'}
+  - {seq: 0, role: markers, filename: assets/KR6v0274_000.markers.yaml, hash: 'sha256:96cf035b58a4ffe676093e0d8834ab2b607707f4a813535c7cb5f1d3a6f08594'}
+  - {seq: 1, role: markers, filename: assets/KR6v0274_001.markers.yaml, hash: 'sha256:33e38fbb418d023b344cc90b2dd668571e4dabbf1ec5d5a89ef926d350a37836'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 東平郡須昌縣□檀寺造經碑
   type: juan
   level: 1
-hash: sha256:ba27dd5ac513b97069467b064d84f4681830a0259c0c60bef14a4801ae02ad2e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fd5ac4d08789030358715e40dd20ed81e3ebdfbb1c3d18d43424f61ba0ddb744
