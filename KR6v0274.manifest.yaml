@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0274/v1
 canonical_location: https://kanripo.org/bkk/KR6v0274/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 東平郡須昌縣□檀寺造經碑
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0274_000.yaml, hash: 'sha256:292010fabb317a94c391cb5a4462000c3cd4eab64c148d327287c3da97c5add9'}
-  - {seq: 1, filename: KR6v0274_001.yaml, hash: 'sha256:9148e0cc3ff48f5b6a882fe4a8ad1b5720e519c56276d5ce42b39ba108579b2e'}
+  - {seq: 1, filename: KR6v0274_001.yaml, hash: 'sha256:8d026998d15e99dd2b152ff4e2ff10bdfb723f23fde53f436034c1c2248160ba'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0274_000.markers.yaml, hash: 'sha256:96cf035b58a4ffe676093e0d8834ab2b607707f4a813535c7cb5f1d3a6f08594'}
-  - {seq: 1, role: markers, filename: assets/KR6v0274_001.markers.yaml, hash: 'sha256:33e38fbb418d023b344cc90b2dd668571e4dabbf1ec5d5a89ef926d350a37836'}
+  - {seq: 1, role: markers, filename: assets/KR6v0274_001.markers.yaml, hash: 'sha256:27fdb69300e41b1853c0b693b90a58d894eddb6b9fb770034427cf02b75044ae'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 東平郡須昌縣□檀寺造經碑
   type: juan
   level: 1
-hash: sha256:fd5ac4d08789030358715e40dd20ed81e3ebdfbb1c3d18d43424f61ba0ddb744
+hash: sha256:d53032467f57de3e3de494ece787efa6569507f057de1475c0c32b919ac02a6d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
